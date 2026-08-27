@@ -21,3 +21,5 @@ export ftp_proxy="http://172.18.64.1:7890/"
 ```bash
 wsl -u your_username
 ```
+
+[(6 封私信 / 1 条消息) 在 WSL 上忘记了 Linux 密码？下面是如何轻松重设的方法 | Linux 中国 - 知乎](https://zhuanlan.zhihu.com/p/386320999)![[Pasted image 20260424095154.png]]
